@@ -1,0 +1,103 @@
+@font-face {
+    font-family: "Inter";
+    src: url(../fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+:root {
+    --grey-900: #141414ff;
+    --grey-800: #1f1f1fff;
+    --grey-700: #333333ff;
+    --green: #c5f82aff;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background-color: var(--grey-900);
+    font-family: "Inter", sans-serif;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100% - 1rem);
+}
+
+.profile-card {
+    background-color: var(--grey-800);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    width: 18rem;
+}
+
+.profile-name {
+    font-weight: 600;
+}
+
+.profile-name {
+    margin-bottom: 0px;
+}
+
+.avatar {
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 5rem;
+    border-radius: 50%;
+    transform-origin: 0 0;
+    transition: transform 500ms ease-in-out;
+
+}
+
+.avatar img:hover {
+    transform: scale(1.1);
+}
+
+.location {
+    color: var(--green);
+    margin-top: 8px;
+    font-size: 0.8rem;
+
+}
+
+.job-title {
+    font-size: 0.9rem;
+}
+
+.social-links {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0 0;
+}
+
+.social-link {
+    background-color: var(--grey-700);
+    border-radius: 8px;
+    margin: 12px 0;
+    padding: 12px 0;
+    cursor: pointer;
+    transition: all 300ms ease-in-out;
+}
+
+.social-link:hover {
+    transform: translateY(-5px);
+
+    a {
+        color: var(--green);
+    }
+}
+
+.social-link a {
+    color: white;
+    text-decoration: none;
+}
+
+.front-end-icon {
+    width: 16px;
+}
